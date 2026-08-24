@@ -4,7 +4,7 @@ Professor\
 School of Computer Science\
 Shanghai Jiao Tong University
 
-Email: shenyy [AT] sjtu.edu.cn\
+Email: shenyy [AT] sjtu.edu.cn
 
 ### Bio
 
