@@ -1,31 +1,44 @@
 ## Yanyan Shen (沈艳艳)
 
-Associate Professor with Tenure\
-Department of Computer Science and Engineering\
+Professor\
+School of Computer Science\
 Shanghai Jiao Tong University
 
 Email: shenyy [AT] sjtu.edu.cn\
-[Data Driven Software Engineering Lab](https://ddst.sjtu.edu.cn/)
 
 ### Bio
 
-Yanyan is currently a tenured associate professor at the [Department of Computer Science and Engineering](https://www.cs.sjtu.edu.cn/en/), Shanghai Jiao Tong University (SJTU). She received her bachelor degree from Peking University (PKU), and obtained her doctoral degree from National University of Singapore (NUS). Her broad research interests include: databases, data mining and machine learning. She focuses on developing efficient and automated solutions to facilitate data analytics in various data-driven application domains including finance, e-commerce, etc.
+Yanyan is currently a professor at the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/), Shanghai Jiao Tong University (SJTU). She received her bachelor degree from Peking University (PKU), and obtained her doctoral degree from National University of Singapore (NUS). Her broad research interests include data management and machine learning, with a central belief that data is the foundation of everything. Guided by this belief, she focuses on developing efficient and automated data management solutions to facilitate both data analytics and agentic systems, across various data-driven application domains. 
 
-Yanyan has won a few awards, including ICDE 2023 best paper award, PVLDB 2022 best research paper award, DASFAA 2019 best paper runner-up, APWeb-WAIM 2018 best student paper award, etc. She has served as a PC member of top international conferences such as SIGMOD, PVLDB, ICDE, KDD and has been selected as VLDB 2023 and 2024 Distinguished Associate Editor, VLDB 2019 Distinguished Reviewer, ICDE 2019 Outstanding Reviewer. She has been invited to serve as Associate Editor of IEEE TKDE, VLDB Journal, and PVLDB 2023/2024. 
+Yanyan has won a few awards, including ICDE 2023 best paper award, PVLDB 2022 best research paper award, DASFAA 2019 best paper runner-up, DASFAA 2024 best student paper award, APWeb-WAIM 2018 best student paper award, etc. She has served as a PC member of top international conferences such as SIGMOD, PVLDB, ICDE, KDD and has been selected as VLDB 2023 and 2024 Distinguished Associate Editor, VLDB 2019 Distinguished Reviewer, ICDE 2019 Outstanding Reviewer. She has been invited to serve as Associate Editor of IEEE TKDE, VLDB Journal, and PVLDB 2023/2024/2026. 
+
+> 📢 **I am looking for PhD and master students enrolled in Fall 2027. If you are strongly committed to research and interested in data management for agentic AI, please send your CV.**
 
 
 ### Research Interests
 
-- DB for AI / DB x AI
-- Complex Data Analytics
-- Responsible Machine Learning
+- Data x AI (training, post-training, inference)
+- Complex Data Analytics with distributed systems and agentic AI
+- Responsible Machine Learning 
 
 
-### Recent Publications 
+### Recent Selected Publications 
 See full publications in [Google Scholar](https://scholar.google.com/citations?hl=en&user=MBuqhZUAAAAJ).
 The code repositories for the recent papers are available [here](https://github.com/SJTU-DMTai).
 
-
+- Yanyan Shen, X. Sean Wang, Xiaoyong Du, Beng Chin Ooi, Hong Mei. [Entity-Centric Data Management for the Ubiquitous Computing Era.](https://files.sciengine.com/pdfs/1674-733X/DFF93EA7CC854ED9AF3E008533726FD8.pdf?attname=Entity-centric+data+management+for+the+ubiquitous+computing+era.pdf) SCIENCE CHINA Information Sciences (SCIS), 2026.
+- Yifei Xu, Yanyan Shen, et al. [HEXA: A Disjoint-Subgraph-Based Indexing Framework for Approximate Nearest Neighbor Search at Billion Scale.](https://github.com/SJTU-DMTai/HEXA) PVLDB, 2026.
+- Xin Zhang, Yanyan Shen, et al. [Efficient GNN Training on Giant Graphs with Collective Batching and Scheduling.](https://www.vldb.org/pvldb/vol19/p1184-zhang.pdf) PVLDB, 2026.
+- Jingzhi Fang, Yanyan Shen, et al. [Mil: Cost-guided Minimum Makespan Scheduling for Applications of Multiple LLMs.](https://dl.acm.org/doi/abs/10.14778/3819518.3819522) PVLDB, 2026.
+- Jingxuan He, et al. [CoShap: A Scalable Coalition Growth Approach to Shapley Value Approximation.](https://dl.acm.org/doi/abs/10.1145/3802032) SIGMOD, 2026.
+- Jiale Deng, Yanyan Shen, et al. [DeMix: Debugging Training Data with Mixed Data Error Types by Investigating Influence Vectors.](https://dl.acm.org/doi/abs/10.1145/3770855.3817774) KDD, 2026.
+- Qing Li, Yanyan Shen, et al. [LCATS: LLM-Guided Constraint-Aware Tabular Data Synthesis.](https://dl.acm.org/doi/abs/10.1145/3770855.3818181) KDD, 2026.
+- Jiale Deng, Yanyan Shen, et al. [Influence Guided Context Selection for Effective Retrieval-Augmented Generation.](https://proceedings.neurips.cc/paper_files/paper/2025/file/2a07497c94cd24b20faa3fd14d847037-Paper-Conference.pdf) NeurIPS, 2025.
+- Lifan Zhao, Yanyan Shen, et al. [Less is More: Unlocking Specialization of Time Series Foundation Models via Structured Pruning.](https://proceedings.neurips.cc/paper_files/paper/2025/file/facaf651f417d3e4afaf23c579e701e6-Paper-Conference.pdf) NeurIPS, 2025.
+- Shihong Gao, Xin Zhang, Yanyan Shen, et al. [Apt-Serve: Adaptive Request Scheduling on Hybrid Cache for Scalable LLM Inference Serving.](https://dl.acm.org/doi/abs/10.1145/3725394) SIGMOD, 2025.
+- Jiaqi Zhu, Shaofeng Cai, Yanyan Shen, et al. [In-Context Adaptation to Concept Drift for Learned Database Operations.](https://arxiv.org/abs/2505.04404) ICML, 2025.
+- Lifan Zhao, Yanyan Shen. [Proactive Model Adaptation Against Concept Drift for Online Time Series Forecasting.](https://dl.acm.org/doi/abs/10.1145/3690624.3709210) KDD, 2025.
+- Qiqi Zhou, Yanyan Shen, et al. [Faster Convergence in Mini-batch Graph Neural Networks Training with Pseudo Full Neighborhood Compensation.](https://www.vldb.org/pvldb/vol18/p4309-zhou.pdf) VLDB, 2025.
 - Yanyan Shen, et al. Efficient Training of Graph Neural Networks on Large Graphs [tutorial](https://github.com/SJTU-DMTai/Data-Management-for-GNN-Training). PVLDB, 2024.
 - Shihong Gao, et al. [SIMPLE: Efficient Temporal Graph Neural Network Training at Scale with Dynamic Data Placement.]() In Proceedings of the 2024 International Conference on Management of Data (SIGMOD), 2024.
 - Jingzhi Fang, et al. [STile: Searching Hybrid Sparse Formats for Sparse Deep Learning Operators Automatically.]() In Proceedings of the 2024 International Conference on Management of Data (SIGMOD), 2024.
@@ -43,18 +56,6 @@ The code repositories for the recent papers are available [here](https://github.
 - Yiming Li, Yanyan Shen, et al. [Zebra: When Temporal Graph Neural Networks Meet Temporal Personalized PageRank.]() In Proceedings of the VLDB Endowment (PVLDB), 2023.
 - Zhikai Wang, Yanyan Shen. [Incremental Learning for Multi-Interest Sequential Recommendation.]() In Proceedings of the 39th IEEE International Conference on Data Engineering (ICDE), 2023.
 - Shuming Kong, Yanyan Shen, et al. [Resolving Training Biases via Influence-based Data Relabeling.]() In Proceedings of the 10th International Conference on Learning Representations (ICLR), 2022. (oral, accept rate = 54/3391)
-- Shuming Kong, Weiyu Cheng, Yanyan Shen, Linpeng Huang.  [AutoSrh: An Embedding Dimensionality Search Framework for Tabular Data Prediction.]() IEEE Transactions on Knowledge and Data Engineering (TKDE), 2022.
-- Yanyan Shen, Lifan Zhao, et al. [RESUS: Warm-Up Cold Users via Meta-Learning Residual User Preferences in CTR Prediction.]() ACM Transactions on Information Systems (TOIS), 2022.
-- Yiming Li, Yanyan Shen, et al. [Camel: Managing Data for Efficient Stream Learning.]() In Proceedings of the 2022 International Conference on Management of Data (SIGMOD), 2022.
-- Qiyu Liu, Yanyan Shen, et al. [LHI: A Learned Hamming Space Index Framework for Efficient Similarity Search.]() In Proceedings of the 2022 International Conference on Management of Data (SIGMOD), 2022.
-- Jingzhi Fang, Yanyan Shen, et al. [ETO: Accelerating Optimization of DNN Operators by High-Performance Tensor Program Reuse.]() In Proceedings of the VLDB Endowment (PVLDB), 2022.
-- Jingshu Peng, et al. [Sancus: Staleness-Aware Communication-Avoiding Full-Graph Decentralized Training in Large-Scale Graph Neural Networks.]() In Proceedings of the VLDB Endowment (PVLDB), 2022.
-- Runjin Chen, Yanyan Shen, et al. [GNEM: A Generic One-to-Set Neural Entity Matching Framework.]() In Proceedings of the Web Conference (TheWebConf), 2021.
-- Qiyu Liu, Yanyan Shen, et al. [LHist: Towards Learning Multi-dimensional Histogram for Massive Spatial Data.]() In Proceedings of the 37th IEEE International Conference on Data Engineering (ICDE), 2021.
-- Yiming Li, Yanyan Shen, et al. [Palette: Towards Multi-source Model Selection and Ensemble for Reuse.]() In Proceedings of the 37th IEEE International Conference on Data Engineering (ICDE), 2021.
-- Jingzhi Fang, Yanyan Shen, et al. [Optimizing DNN Computation Graph using Graph Substitutions.]() In Proceedings of the VLDB Endowment (PVLDB), 2020. 
-- Qiyu Liu, Libin Zheng, Yanyan Shen, et al. [Stable Learned Bloom Filters for Data Streams.]() In Proceedings of the VLDB Endowment (PVLDB), 2020. 
-- Weiyu Cheng, Yanyan Shen, et al. [Adaptive Factorization Network: Learning Adaptive-Order Feature Interactions.]() In Proceedings of the 34th AAAI Conference on Artificial Intelligence (AAAI), 2020. (accept rate=1591/7737)
 
 
 ### Professional Service
@@ -75,19 +76,20 @@ The code repositories for the recent papers are available [here](https://github.
 - IEEE Transactions on Knowledge and Data Engineering (TKDE)
 - ACM Transactions on Information Systems (TOIS)
 - IEEE Transactions on Parallel and Distributed Systems (TPDS)
+- IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
 - IEEE Transactions on Computers (TC)
 - IEEE Transactions on Intelligent Transportation Systems (TITS)
 - ACM/IMS Transactions on Data Science (TDS)
 
 **Conferences Program Committee**
 
-- ACM International Conference on Management of Data (SIGMOD): 2021, 2023, 2024 (Demo-track)
-- PVLDB Review Board: 2019, 2020, 2022, 2023 (Associate Editor), 2024 (Associate Editor), 2025
-- IEEE International Conference on Data Engineering (ICDE): 2018, 2019, 2020, 2022, 2023 (Demo Co-chair), 2025
--	ACM International Conference on Knowledge Discovery and Data Mining (SIGKDD): 2019, 2020, 2021, 2022, 2025
+- ACM International Conference on Management of Data (SIGMOD): 2021, 2023, 2024, 2026 (Demo-track)
+- PVLDB Review Board: 2019, 2020, 2022, 2023 (Associate Editor), 2024 (Associate Editor), 2025, 2026 (Associate Editor), 2027
+- IEEE International Conference on Data Engineering (ICDE): 2018, 2019, 2020, 2022, 2023 (Demo Co-chair), 2025, 2027
+-	ACM International Conference on Knowledge Discovery and Data Mining (SIGKDD): 2019, 2020, 2021, 2022, 2025, 2026
 -	IEEE International Conference on Big Data: 2022 (PC Vice-Co-Chair)
+-	AAAI Conference on Artificial Intelligence (AAAI): 2019, 2020, 2021, 2022, 2027 (SPC)
 -	International Joint Conference on Artificial Intelligence (IJCAI): 2018, 2019, 2020
--	AAAI Conference on Artificial Intelligence (AAAI): 2019, 2020, 2021, 2022
 -	ACM Symposium on Cloud Computing (SOCC): 2020
 -	ACM International Conference on Information and Knowledge Management (CIKM): 2019
 -	SIAM International Conference on Data Mining (SDM): 2021
