@@ -26,6 +26,7 @@ Yanyan has won a few awards, including ICDE 2023 best paper award, PVLDB 2022 be
 See full publications in [Google Scholar](https://scholar.google.com/citations?hl=en&user=MBuqhZUAAAAJ).
 The code repositories for the recent papers are available [here](https://github.com/SJTU-DMTai).
 
+- Yifei Xu, et al. [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants.](https://arxiv.org/abs/2611.34624) 
 - Yanyan Shen, X. Sean Wang, Xiaoyong Du, Beng Chin Ooi, Hong Mei. [Entity-Centric Data Management for the Ubiquitous Computing Era.](https://files.sciengine.com/pdfs/1674-733X/DFF93EA7CC854ED9AF3E008533726FD8.pdf?attname=Entity-centric+data+management+for+the+ubiquitous+computing+era.pdf) SCIENCE CHINA Information Sciences (SCIS), 2026.
 - Yifei Xu, Yanyan Shen, et al. [HEXA: A Disjoint-Subgraph-Based Indexing Framework for Approximate Nearest Neighbor Search at Billion Scale.](https://github.com/SJTU-DMTai/HEXA) PVLDB, 2026.
 - Xin Zhang, Yanyan Shen, et al. [Efficient GNN Training on Giant Graphs with Collective Batching and Scheduling.](https://www.vldb.org/pvldb/vol19/p1184-zhang.pdf) PVLDB, 2026.
@@ -82,10 +83,10 @@ The code repositories for the recent papers are available [here](https://github.
 
 **Conferences Program Committee**
 
-- ACM International Conference on Management of Data (SIGMOD): 2021, 2023, 2024, 2026 (Demo-track)
+- ACM International Conference on Management of Data (SIGMOD): 2021, 2023, 2024, 2026/2027 (Demo-track)
 - PVLDB Review Board: 2019, 2020, 2022, 2023 (Associate Editor), 2024 (Associate Editor), 2025, 2026 (Associate Editor), 2027
 - IEEE International Conference on Data Engineering (ICDE): 2018, 2019, 2020, 2022, 2023 (Demo Co-chair), 2025, 2027
--	ACM International Conference on Knowledge Discovery and Data Mining (SIGKDD): 2019, 2020, 2021, 2022, 2025, 2026
+-	ACM International Conference on Knowledge Discovery and Data Mining (SIGKDD): 2019, 2020, 2021, 2022, 2025, 2026, 2027
 -	IEEE International Conference on Big Data: 2022 (PC Vice-Co-Chair)
 -	AAAI Conference on Artificial Intelligence (AAAI): 2019, 2020, 2021, 2022, 2027 (SPC)
 -	International Joint Conference on Artificial Intelligence (IJCAI): 2018, 2019, 2020
